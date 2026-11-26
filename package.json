@@ -1,0 +1,10 @@
+{
+  "name": "brain-set",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A five-minute daily brain workout. Same puzzles for everyone each day, so you can challenge friends.",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test test/*.test.js"
+  }
+}
